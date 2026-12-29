@@ -46,12 +46,12 @@ DIV = "━━━━━━━━━━━━━━━━━━"
 # ══════════════════════════════════════════════════════════════════════
 # CONFIG
 # ══════════════════════════════════════════════════════════════════════
-BOT_TOKEN     = "9095688616:AAFGfgInNqo3j9x15pEIyNxg8OtzZn4-R3w"
+BOT_TOKEN     = "9096659476:AAFbWs74H3lWCAY0pdopJLxFhkbw0vewlc8"
 
 # YAHAN USERS KI TELEGRAM ID DAALEIN
 # Empty list = sab users allowed. IDs daalo to sirf unko allow.
 ALLOWED_USERS = []
-ADMIN_IDS = [8739344756]
+ADMIN_IDS = [8699325851]
 
 BOT_ENABLED = True
 AUTH_FILE = "auth_users.json"       # approved / pending
